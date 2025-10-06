@@ -1,0 +1,81 @@
+{
+  "name": "BOOOMERANGS - Корпоративный чат",
+  "short_name": "BOOOMERANGS",
+  "description": "Корпоративный чат с AI помощником, VK интеграцией и WooCommerce",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "productivity",
+    "social"
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Общий чат",
+      "short_name": "Общий",
+      "description": "Открыть общий чат для всех сотрудников",
+      "url": "/chat",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Личный AI",
+      "short_name": "AI",
+      "description": "Открыть личный чат с AI помощником",
+      "url": "/private",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Оптовый отдел",
+      "short_name": "Оптовый",
+      "description": "Открыть чат оптового отдела",
+      "url": "/wholesale",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Арт-цех",
+      "short_name": "Дизайн",
+      "description": "Открыть чат арт-цеха",
+      "url": "/design",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
